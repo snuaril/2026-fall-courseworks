@@ -201,3 +201,9 @@ Language, AI, and Robots – The Future of Humanity Through the Lens of Philosop
 ## AI Agent Grand Battle
 
 [<img src="https://raw.githubusercontent.com/101beee/ai-agent-grand-battle-2026/main/assets/poster.jpg" alt="AI Agent Grand Battle 2026 poster" width="460" />](https://github.com/101beee/ai-agent-grand-battle-2026)
+
+## Photos
+
+![2026 주제탐구세미나2 종강 단체사진](https://raw.githubusercontent.com/101beee/ai-agent-grand-battle-2026/main/assets/%EC%A3%BC%ED%83%90%EC%84%B82026_%EC%A2%85%EA%B0%95%EB%8B%A8%EC%82%AC%EC%A7%84.jpg)
+
+*2026 주제탐구세미나2 종강 단체사진*
